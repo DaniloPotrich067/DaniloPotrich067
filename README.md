@@ -2,13 +2,12 @@
 
 # Danilo Potrich
 
-### Engenharia de Software · Dados · ETL · Backend
+### Estudante de Engenharia de Software · Suporte e Infraestrutura · Automação · Desenvolvimento
 
-**Dourados, MS, Brasil**
+📍 Dourados, MS, Brasil · 🎓 UNIGRAN (conclusão em 2027) · 🇧🇷 Português nativo · 🇺🇸 Inglês avançado
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-danilo--potrich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danilopotrich067)
 [![Email](https://img.shields.io/badge/Gmail-danilopotrichms-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danilopotrichms@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-DaniloPotrich067-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DaniloPotrich067)
 
 </div>
 
@@ -16,90 +15,90 @@
 
 ## Sobre mim
 
-Estudante de Engenharia de Software com foco em **Análise de Dados**, **Engenharia de ETL** e **Desenvolvimento Backend**. Construo pipelines de dados reais, dashboards interativos e soluções orientadas a resultados de negócio. Disponível para **estágio ou aprendizagem**.
+Estudante de Engenharia de Software com experiência prática em **suporte técnico**, **automação industrial** e **desenvolvimento web**. Trabalho no dia a dia com chamados, manutenção de equipamentos e sistemas, monitoramento de servidores e automação de rotinas. Em paralelo, construo aplicações completas, do banco de dados ao deploy.
 
-> "Código que não gera valor é só ruído."
+🔎 **Procuro:** estágio ou vaga júnior em **Infraestrutura / Suporte / DevOps** ou **Desenvolvimento de Software**.
+
+## Experiência
+
+| Quando | Onde | O que fiz |
+|---|---|---|
+| Jun/2026 – hoje | **Calunaty Sistemas & Automação Comercial**, Técnico de Suporte | Atendimento de chamados de hardware, software e conectividade; instalação, configuração e manutenção preventiva e corretiva; registro e acompanhamento de chamados. |
+| Mai – Set/2025 | **Inpasa Brasil**, Aprendiz de Automação Industrial | Automatizei backups de CLPs com Rockwell AssetCentre, monitorei servidores e criei dashboards em Power BI para apoiar decisões da equipe. |
 
 ---
 
 ## Stack
 
-### 🐍 Back-end & Dados
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL_Pipelines-FF6F00?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🖥️ Front-end & Dashboards
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### ☁️ Nuvem & DevOps
+**Infra, redes e suporte**
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+Também: RDP, monitoramento de servidores, VLANs e políticas de acesso, Rockwell Automation (AssetCentre).
+
+**Desenvolvimento**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+
+**Dados e BI**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ---
 
-## Projetos em Destaque
+## Projeto em destaque
 
-### 📊 [TMDB BI Dashboard](https://github.com/DaniloPotrich067/TMDB-BI-bussiness-questions-dashboard)
-Dashboard de Business Intelligence em Streamlit com pipeline ETL completo sobre dados da API TMDB. Responde questões de negócio sobre curadoria, demanda, mix de gêneros e ROI, com KPIs, filtros dinâmicos e alertas visuais.
+### 🛍️ Farm Imports · [loja no ar](https://www.farmimports.com.br)
+E-commerce completo em produção, com painel administrativo. O código é privado, por ser um projeto comercial.
 
-`Python` `Streamlit` `ETL` `PostgreSQL`
+- **Loja e painel:** catálogo com variantes, estoque, pedidos, banners, promoções por categoria e condições de pagamento dinâmicas.
+- **Pagamentos e frete:** checkout transparente com Pix e cartão via Mercado Pago (com validação de webhook) e cotação de frete.
+- **Infra e qualidade:** Next.js 16, React 19, TypeScript, PostgreSQL (Neon), imagens em Cloudflare R2, deploy na Vercel, CI com GitHub Actions, Dependabot, monitoramento com Sentry e consentimento de cookies (LGPD).
 
----
-
-### 🌎 [PIB & Análise Demográfica](https://github.com/DaniloPotrich067/PIB_Analise_Demografica)
-Pipeline ETL com dados do IBGE para análise demográfica e econômica do Brasil. Inclui mapas coropléticos, histogramas e dashboards interativos com indicadores por estado.
-
-`Python` `Pandas` `IBGE API` `Visualização de Dados`
+`Next.js` `TypeScript` `PostgreSQL` `Vercel` `CI/CD` `Sentry`
 
 ---
 
-### 📉 [Análise Financeira (Microsoft Financials)](https://github.com/DaniloPotrich067/AnaliseFinanceira)
-Análise descritiva pós-ETL sobre a base Financials da Microsoft. Visuais para explorar vendas, lucro e unidades vendidas com foco em identificação de padrões e suporte à decisão estratégica.
+## Outros projetos
 
-`Python` `ETL` `Análise Descritiva`
+### ☁️ Infraestrutura e suporte
+- **[Redução de Custos com AWS](https://github.com/DaniloPotrich067/-Redu-o-dos-Custos-em-Farm-cias-com-AWS)**: FinOps com AWS Compute Optimizer, S3 Intelligent-Tiering e AWS Budgets para eliminar recursos ociosos.
+- **[Assistente de Impressão](https://github.com/DaniloPotrich067/PrinterToolUtility)**: aplicativo C# / WPF / .NET 8 que diagnostica e corrige os erros de impressão 0x0000005B, 0x000004F8 e 0x0000011B.
+- **[Gerência de Configuração com Git](https://github.com/DaniloPotrich067/gc-pr-danilopotrich-enzonakano)**: fluxo de issue, branch, pull request e merge com regras de versionamento.
 
----
+### 💻 Desenvolvimento
+- **[HelpPC](https://github.com/DaniloPotrich067/HelpPC)** ([site](https://helppc.vercel.app)): site de serviços de informática em Next.js, com catálogo, orçamento e SEO.
+- **[Organiza Tarefas](https://github.com/DaniloPotrich067/organizador_de_tarefas_p2)**: app Flutter com login (Firebase Auth) e tarefas na nuvem.
+- **[Agenda de Consultas](https://github.com/DaniloPotrich067/gc-2026-2-danilopotrich)**: agendamento com controle de horário ocupado e CHANGELOG.
 
-### 🎮 [Xbox Game Pass Sales Dashboard](https://github.com/DaniloPotrich067/Xbox-Game-Pass-Sales---Dashboard)
-Dashboard interativo em Excel para análise de vendas de assinaturas do Xbox Game Pass, incluindo EA Play e Minecraft Season Pass.
-
-`Excel` `Dashboard` `Análise de Vendas`
-
----
-
-### ☁️ [Redução de Custos com AWS](https://github.com/DaniloPotrich067/-Redu-o-dos-Custos-em-Farm-cias-com-AWS)
-Implementação de AWS Compute Optimizer, S3 Intelligent-Tiering e AWS Budgets para otimização de infraestrutura no setor farmacêutico. Foco em FinOps e eliminação de recursos ociosos.
-
-`AWS` `FinOps` `Cloud`
+### 📊 Dados
+- **[TMDB BI Dashboard](https://github.com/DaniloPotrich067/TMDB-BI-bussiness-questions-dashboard)**: dashboard em Streamlit com pipeline ETL sobre a API do TMDB.
+- **[PIB & Análise Demográfica](https://github.com/DaniloPotrich067/PIB_Analise_Demografica)**: pipeline ETL com dados do IBGE e mapas interativos.
 
 ---
 
-### 🐍 [ETL com Python](https://github.com/DaniloPotrich067/ETL-Python)
-Pipeline ETL com Pandas: leitura de CSV, transformações (padronização de nomes, cálculo de idade, validação de e-mails) e exportação dos dados limpos.
+## Formação e cursos
 
-`Python` `Pandas` `ETL`
+- **Bacharelado em Engenharia de Software**, UNIGRAN (2024 – 2027, em andamento)
+- **Técnico em Administração**, Senai MS (2025)
+- Linux: diretórios, arquivos, permissões e processos
+- Redes: da intranet a projetos com VLANs, políticas de acesso e conexão com a internet
+- Desenvolvimento orientado a objetos com Python
+- Microsoft Excel 2016 (básico)
 
 ---
-
-## Estatísticas
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DaniloPotrich067&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DaniloPotrich067&layout=compact&theme=tokyonight&hide_border=true)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=DaniloPotrich067&theme=tokyonight&hide_border=true&locale=pt_BR)](https://git.io/streak-stats)
-
-</div>
-
----
-
-<div align="center">
-  <sub>Feito com 💙 por Danilo Potrich · Disponível para estágio e aprendizagem</sub>
+  <sub>Aberto a conversar sobre oportunidades · <a href="https://www.linkedin.com/in/danilopotrich067">LinkedIn</a> · <a href="mailto:danilopotrichms@gmail.com">E-mail</a></sub>
 </div>
